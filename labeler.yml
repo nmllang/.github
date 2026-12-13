@@ -1,0 +1,20 @@
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "docs/**"
+
+scripts:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "scripts/**"
+
+site-kit:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "site-kit/**"
+
+workflows:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/workflows/**"
+          - "workflows/**"
