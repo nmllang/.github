@@ -8,10 +8,10 @@ NML 由理秩科技（NewtonRank）发起并赞助，语言标准与开源生态
 
 | 站点 | 地址 | 说明 |
 | --- | --- | --- |
-| 语言官网 | <https://nml-lang.org> | 核心优势、生态实现、学术引用与 NForge Studio 下载引导 |
-| 规范站 | <https://spec.nml-lang.org> | 语言规范、形式化文法、RFC 提案与一致性测试 |
-| 书站 | <https://book.nml-lang.org> | A15《NML 理论与实践》在线全书及 PDF 下载 |
-| 基准站 | <https://benchmarks.nml-lang.org> | CAE/CFD 求解器精度与性能排行榜 |
+| 语言官网 | <https://nml-lang.org> | 双语介绍、示例和工具信息 |
+| 规范站 | <https://spec.nml-lang.org> | v0.5 草案，待发布 |
+| 书站 | 筹备中 | NML 理论与实践 |
+| 基准站 | 筹备中 | 基准测试集 |
 
 ## 本仓库的用途
 
