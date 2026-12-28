@@ -1,9 +1,13 @@
 # NML · Numerical Modeling Language
 
-NML 是面向数值建模的语言。我们在这里维护语言规范、站点与共享出版工具。
+NML is a language for numerical modeling. Here we maintain the language specification, websites, and shared publishing toolchain.
 
-- [规范仓库](https://github.com/nmllang/nml-spec) 收录 v0.5 工作草案和 v0.6 概念提案。
-- [中英文门户](https://github.com/nmllang/nmllang.github.io) 提供语法示例、文档和工具信息。
-- [共享工具包](https://github.com/nmllang/nml-site-kit) 负责构建、渲染和校验。
+- [nml-spec](https://github.com/nmllang/nml-spec) holds the v0.5 working draft and v0.6 concept proposals.
+- [nmllang.github.io](https://github.com/nmllang/nmllang.github.io) is the bilingual portal with syntax examples, documentation, and tool information.
+- [nml-site-kit](https://github.com/nmllang/nml-site-kit) provides build, rendering, and validation tooling.
 
-主书与基准测试集正在筹备中。欢迎通过 [nml@newtonrank.com](mailto:nml@newtonrank.com) 反馈规范问题。
+The main book and benchmark suite are in preparation. Please send specification feedback to [nml@newtonrank.com](mailto:nml@newtonrank.com).
+
+---
+
+[简体中文](https://github.com/nmllang/.github/blob/main/profile/README.zh-CN.md)

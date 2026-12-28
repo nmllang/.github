@@ -1,33 +1,35 @@
 # nmllang/.github
 
-NML（Numerical Modeling Language，数值建模语言）开源组织的官方主页，以及组织级治理文件仓库。
+[简体中文](README.zh-CN.md) | English
 
-NML 由理秩科技（NewtonRank）发起并赞助，语言标准与开源生态托管在 GitHub 的 [`nmllang`](https://github.com/nmllang) 组织下。该组织与闭源商业研发在平台层面完全分离，专注承载语言规范与开放工具链。
+Official home of the NML (Numerical Modeling Language) open-source organization, and the repository for organization-wide governance files.
 
-## 官方站点
+NML was initiated and is sponsored by NewtonRank (理秩科技). The language standard and open-source ecosystem are hosted under the [`nmllang`](https://github.com/nmllang) organization on GitHub. The organization is kept fully separate from closed-source commercial development at the platform level and focuses on the language specification and an open toolchain.
 
-| 站点 | 地址 | 说明 |
+## Official sites
+
+| Site | Address | Description |
 | --- | --- | --- |
-| 语言官网 | <https://nml-lang.org> | 双语介绍、示例和工具信息 |
-| 规范站 | <https://spec.nml-lang.org> | v0.5 草案，待发布 |
-| 书站 | 筹备中 | NML 理论与实践 |
-| 基准站 | 筹备中 | 基准测试集 |
+| Language portal | <https://nml-lang.org> | Bilingual introduction, examples, and tool information |
+| Specification site | <https://spec.nml-lang.org> | v0.5 draft, pending release |
+| Book site | In preparation | NML Theory and Practice |
+| Benchmark site | In preparation | Benchmark suite |
 
-## 本仓库的用途
+## Purpose of this repository
 
-本仓库对应未来的 `github.com/nmllang/.github`，**只存放组织级治理文件**，不承载任何源码或站点内容，包括：
+This repository corresponds to `github.com/nmllang/.github` and **contains only organization-level governance files**, no source code or site content. It includes:
 
-- [`CONTRIBUTING.md`](CONTRIBUTING.md)：分支命名、PR 流程、提交规范与 CI 必过项
-- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)：贡献者行为准则
-- [`SECURITY.md`](SECURITY.md)：安全漏洞披露流程
-- [`CODEOWNERS`](CODEOWNERS)：组织级代码所有者
-- [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE/)：默认 Issue 模板与配置
-- [`pull_request_template.md`](pull_request_template.md)：默认 PR 模板
-- [`labeler.yml`](labeler.yml) 与 [`.github/workflows/labeler.yml`](.github/workflows/labeler.yml)：PR 自动打标签
+- [`CONTRIBUTING.md`](CONTRIBUTING.md): branch naming, pull request workflow, commit conventions, and required CI checks
+- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md): contributor code of conduct
+- [`SECURITY.md`](SECURITY.md): security vulnerability disclosure process
+- [`CODEOWNERS`](CODEOWNERS): organization-level code owners
+- [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE/): default issue templates and configuration
+- [`pull_request_template.md`](pull_request_template.md): default pull request template
+- [`labeler.yml`](labeler.yml) and [`.github/workflows/labeler.yml`](.github/workflows/labeler.yml): automatic PR labeling
 
-按 GitHub 约定，本仓库根部的社区健康文件会作为 `nmllang` 组织下所有仓库的默认值。各项目的源码、文档与站点请见对应的独立仓库。
+By GitHub convention, the community health files at the root of this repository serve as the defaults for all repositories under the `nmllang` organization. Source code, documentation, and sites for each project live in their respective independent repositories.
 
-## 联系
+## Contact
 
-- 社区邮箱：<nml@newtonrank.com>
-- 安全问题请按 [`SECURITY.md`](SECURITY.md) 的流程私下报告，请勿公开提交 Issue。
+- Community email: <nml@newtonrank.com>
+- To report a security issue, follow the private disclosure process in [`SECURITY.md`](SECURITY.md); please do not open a public issue.
