@@ -33,3 +33,16 @@ By GitHub convention, the community health files at the root of this repository 
 
 - Community email: <nml@newtonrank.com>
 - To report a security issue, follow the private disclosure process in [`SECURITY.md`](SECURITY.md); please do not open a public issue.
+
+## License
+
+Copyright (c) 2026 NewtonRank (理秩科技). Organization governance documents in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE).
+
+License index for the `nmllang` organization:
+
+| Repository | Content | License |
+| --- | --- | --- |
+| `nml-spec`, `nml-book` | Specification and book text | CC BY 4.0 |
+| `nml-spec/scripts`, `nml-book/scripts` | Tooling and scripts | Apache-2.0 |
+| `nml-site-kit`, `nmllang.github.io` | Code, scripts, and templates | Apache-2.0 |
+| `.github` | Governance documents | CC BY 4.0 |

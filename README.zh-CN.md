@@ -33,3 +33,16 @@ NML 由理秩科技（NewtonRank）发起并赞助，语言标准与开源生态
 
 - 社区邮箱：<nml@newtonrank.com>
 - 安全问题请按 [`SECURITY.md`](SECURITY.md) 的流程私下报告，请勿公开提交 Issue。
+
+## 许可证
+
+版权所有 (c) 2026 NewtonRank (理秩科技)。本仓库的组织治理文档采用[知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)，见 [LICENSE](LICENSE)。
+
+`nmllang` 组织各仓许可一览：
+
+| 仓库 | 内容 | 许可 |
+| --- | --- | --- |
+| `nml-spec`、`nml-book` | 规范与书稿正文 | CC BY 4.0 |
+| `nml-spec/scripts`、`nml-book/scripts` | 工具与脚本 | Apache-2.0 |
+| `nml-site-kit`、`nmllang.github.io` | 代码、脚本与模板 | Apache-2.0 |
+| `.github` | 治理文档 | CC BY 4.0 |
